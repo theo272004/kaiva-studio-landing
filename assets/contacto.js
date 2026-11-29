@@ -167,11 +167,6 @@
     c.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : btn.click(); } });
   });
 
-  /* La consulta es gratis: se dice junto al formulario en todas las páginas. */
-  if (nota && /^Te contestamos/.test(nota.textContent.trim())) {
-    nota.textContent = 'La consulta es gratis. ' + nota.textContent.trim();
-  }
-
   var ok = document.createElement('div');
   ok.className = 'kv-ok';
   ok.setAttribute('aria-hidden', 'true');
