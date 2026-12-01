@@ -33,7 +33,7 @@
   var CRM = 'https://diagnostico.kaivastudio.com/api/contacto.php';
   var HOJA_LEADS = 'https://script.google.com/macros/s/AKfycbwqEv37I6bl8g7xdZxrTHgMWswDPAGO6bDbHH70JgLFeqhfLwE0NrJEc_iGTnU-zwEZTA/exec';
   var EJS = { service: 'service_94uqq2e', template: 'template_brvipe9', key: '7bRjr4NU9L0Y5gDsy', endpoint: 'https://api.emailjs.com/api/v1.0/email/send' };
-  var FALLO = 'No pudimos enviarlo. Escríbenos a info@kaivastudio.com o por WhatsApp al +57 302 413 7374.';
+  var FALLO = 'No pudimos enviarlo. Escríbenos a info@kaivastudio.com o por WhatsApp al +57 301 011 9465.';
 
   var email = document.getElementById('email');
   var nota = document.getElementById('formNote');
