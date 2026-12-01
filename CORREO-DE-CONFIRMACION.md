@@ -45,7 +45,7 @@ Vale la pena: confirma que el mensaje sí salió, deja tu correo en su bandeja
    Un saludo,
    Kaiva Studio
    Barranquilla, Colombia
-   info@kaivastudio.com · wa.me/573024137374
+   info@kaivastudio.com · wa.me/573010119465
    ```
 
    Tres cosas que hace este texto y el anterior no:
