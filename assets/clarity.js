@@ -55,6 +55,8 @@
   function cargar() {
     // Solo el sitio de verdad: no grabar las sesiones de los servidores de prueba (2026-10-19).
     if (cargado || !PROYECTO || !/(^|\.)kaivastudio\.com$/.test(location.hostname)) return;
+    // Los navegadores del equipo (marcados con ?interno=1, ver consentimiento.js) no cuentan.
+    try { if (localStorage.getItem('kv-interno') === '1') return; } catch (e) { }
     cargado = true;
 
     /* Este es el fragmento oficial de Clarity, con una diferencia: el
