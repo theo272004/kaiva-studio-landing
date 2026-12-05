@@ -54,6 +54,9 @@ sector, no tarifas de Kaiva.
 
 ## Recursos
 
+- [¿Se rompió el cifrado de internet? (diciembre de 2026)](https://kaivastudio.com/blog/cifrado-de-internet-que-paso-que-revisar/):
+  qué dijeron entre el 2 y el 5 de diciembre de 2026 el gobierno de Estados Unidos, Anthropic y OpenAI sobre
+  debilidades en parte de la criptografía, qué no se ha publicado y qué puede revisar una empresa en su web.
 - [Caída de Outlook y Microsoft 365 (noviembre de 2026)](https://kaivastudio.com/blog/caida-de-outlook-microsoft-365-que-paso/):
   qué pasó entre el 12 y el 14 de noviembre de 2026, la causa que dio Microsoft (un problema en una ampliación
   de capacidad de su red, sin indicios de ataque), por qué los correos llegaron tarde pero no se perdieron
