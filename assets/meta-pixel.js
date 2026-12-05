@@ -41,6 +41,8 @@
   function cargar() {
     // Solo el sitio de verdad: los servidores de prueba no cuentan como visitas.
     if (cargado || !PIXEL || !/(^|\.)kaivastudio\.com$/.test(location.hostname)) return;
+    // Los navegadores del equipo (marcados con ?interno=1, ver consentimiento.js) no cuentan.
+    try { if (localStorage.getItem('kv-interno') === '1') return; } catch (e) { }
     cargado = true;
 
     /* El fragmento oficial de Meta, dentro de una función para poder
