@@ -1035,6 +1035,18 @@ input,textarea{cursor:text}
 .final .final-core .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 @media (max-width:900px){.dw-grid,.dw-linea{grid-template-columns:repeat(2,minmax(0,1fr))}.dw-pasos{grid-template-columns:repeat(2,minmax(0,1fr))}.dw-local{grid-template-columns:1fr}}
 @media (max-width:640px){.dw-casos,.dw-grid,.dw-linea,.dw-pasos{grid-template-columns:1fr}.dw-local ul{grid-template-columns:1fr}.dw-local{padding:28px 20px}}
+/* ---------- rediseño 2026-12: el trabajo a la vista, como en la portada ---------- */
+.ns-hero.dw-hero{padding-bottom:28px}
+.dw-hero .car{margin-top:clamp(28px,4vw,48px)}
+.dw-feat{margin-top:clamp(36px,4.5vw,52px)}
+.dw-feat .acc-inner p{margin:0}
+@media (min-width:901px){.dw-feat.flip>.laptop{order:2}}
+.ns-sec .devices{margin-top:clamp(36px,4.5vw,52px)}
+.dw-lista{margin-top:28px;gap:28px 24px}
+.dw-lista li{padding:18px 0 0;border-radius:0;background:none;box-shadow:inset 0 1px 0 var(--line)}
+.dw-lista li:hover{transform:none}
+.dw-linea{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.dw-linea li{flex:0 0 min(280px,78%);scroll-snap-align:start}
 </style>
   <script type="application/ld+json">
 {
@@ -1215,6 +1227,18 @@ input,textarea{cursor:text}
         <div class="actions"><a class="btn btn-white" href="/agendar/">Agendar llamada</a><a class="btn btn-ghost" href="https://wa.me/573010119465" target="_blank" rel="noopener">Escríbenos por WhatsApp <svg><use href="#i-arrow"/></svg></a></div>
         <p class="dw-meta">Desde 2 a 3 semanas · Sin plantillas · El sitio y el dominio quedan a tu nombre</p>
       </div>
+    <h2 class="sr-only">Proyectos de Kaiva Studio</h2>
+    <div class="car" id="car" role="region" aria-roledescription="carrusel" aria-label="Proyectos de Kaiva Studio">
+      <figure class="ci" data-name="Thallo Digital" data-kind="Marca y sitio web" data-caso="/portfolio/thallo-digital/"><img src="/assets/inicio/trabajo-thallo.webp" srcset="/assets/inicio/trabajo-thallo-960.webp 960w, /assets/inicio/trabajo-thallo.webp 1440w" sizes="(max-width:700px) 480px, 100vw" alt="Página de inicio del sitio web de Thallo Digital" width="1440" height="738" fetchpriority="high"></figure>
+      <figure class="ci" data-name="CS Travel Group" data-kind="Sitio web" data-caso="/portfolio/cs-travel-group/"><img src="/assets/inicio/trabajo-cstravel-home.webp" srcset="/assets/inicio/trabajo-cstravel-home-960.webp 960w, /assets/inicio/trabajo-cstravel-home.webp 1440w" sizes="(max-width:700px) 480px, 100vw" alt="Página de inicio del sitio web de CS Travel Group" width="1440" height="738"></figure>
+      <figure class="ci" data-name="Portal CS Travel Group" data-kind="Plataforma a medida para aliados" data-caso="/portfolio/cs-travel-group/"><img src="/assets/inicio/trabajo-cstravel-software.webp" srcset="/assets/inicio/trabajo-cstravel-software-960.webp 960w, /assets/inicio/trabajo-cstravel-software.webp 1600w" sizes="(max-width:700px) 480px, 100vw" alt="Plataforma a medida de CS Travel Group para sus aliados" width="1600" height="833"></figure>
+    </div>
+
+    <div class="car-cap">
+      <button class="arrow prev" id="carPrev" type="button" aria-label="Proyecto anterior"><svg><use href="#i-arrow"/></svg></button>
+      <div class="txt"><a class="cap-caso" id="capCaso" href="/portfolio/thallo-digital/"><b id="capName">Thallo Digital</b></a><small id="capKind">Marca y sitio web</small></div>
+      <button class="arrow" id="carNext" type="button" aria-label="Proyecto siguiente"><svg><use href="#i-arrow"/></svg></button>
+    </div>
     </header>
 
     <section class="ns-sec" aria-labelledby="dw-por-t">
@@ -1228,23 +1252,6 @@ input,textarea{cursor:text}
         <li data-from="0" data-to="1"><b><span class="val">1</span><small>equipo</small></b><span>Diseño y desarrollo juntos desde el primer día: lo que apruebas es lo que se publica.</span></li>
         <li data-from="0" data-to="100" data-suffix="&nbsp;%"><b><span class="val">100&nbsp;%</span><small>tuya</small></b><span>El sitio, el código y el dominio quedan a tu nombre. Te lo llevas si algún día te vas.</span></li>
       </ul>
-    </section>
-
-    <section class="ns-sec" aria-labelledby="dw-casos-t">
-      <div class="ns-row">
-        <h2 id="dw-casos-t"><span class="dim">Trabajo real,</span> en línea ahora mismo</h2>
-        <p>Sitios con su dominio y su cliente detrás. Puedes entrar a cada uno y verlo funcionando.</p>
-      </div>
-      <div class="dw-casos">
-        <a class="dw-caso lift" href="/portfolio/thallo-digital/">
-          <img src="/assets/inicio/trabajo-thallo.webp" alt="Página de inicio del sitio web de Thallo Digital" width="1440" height="738" loading="lazy">
-          <span class="dw-caso-txt"><b>Thallo Digital</b><span>Sitio web e identidad de marca.</span><i>Ver el caso <svg><use href="#i-arrow"/></svg></i></span>
-        </a>
-        <a class="dw-caso lift" href="/portfolio/cs-travel-group/">
-          <img src="/assets/inicio/trabajo-cstravel-home.webp" alt="Página de inicio del sitio web de CS Travel Group" width="1440" height="738" loading="lazy">
-          <span class="dw-caso-txt"><b>CS Travel Group</b><span>Sitio web para viajeros y empresas, y un portal a medida para sus aliados.</span><i>Ver el caso <svg><use href="#i-arrow"/></svg></i></span>
-        </a>
-      </div>
       <p class="dw-mas"><a href="/portfolio/">Ver todo el portfolio <svg><use href="#i-arrow"/></svg></a></p>
     </section>
 
@@ -1253,11 +1260,48 @@ input,textarea{cursor:text}
         <h2 id="dw-tipos-t"><span class="dim">Páginas web</span> para empresas de Barranquilla</h2>
         <p>Tres encargos distintos, que se resuelven distinto. Si no sabes cuál es el tuyo, cuéntanos qué te está fallando y lo vemos.</p>
       </div>
-      <ul class="dw-grid">
-        <li><h3>Página corporativa</h3><p>El sitio de tu empresa: qué haces, por qué confiar en ti y cómo escribirte. Pensado para quien te busca desde el celular.</p></li>
-        <li><h3>Rediseño de tu página actual</h3><p>Si ya tienes sitio y se quedó atrás, lo rehacemos conservando lo que funciona y cuidando las direcciones que Google ya conoce.</p></li>
-        <li><h3>Página para una campaña</h3><p>Una sola página para un producto, un proyecto o un lanzamiento, con un único paso claro: escribirte, cotizar o comprar.</p></li>
-      </ul>
+      <div class="features dw-feat">
+        <div class="laptop"><div class="lid"><span class="cam"></span><div class="screen">
+<div class="pane on" aria-label="Ejemplo interactivo de una web">
+                <div class="mw" id="mw">
+                  <div class="mw-bar"><i></i><i></i><i></i><span class="mw-url">tuempresa.com</span></div>
+                  <div class="mw-site">
+                    <div class="mw-nav"><b>tuempresa<i>.</i></b><span>Inicio</span><span>Servicios</span><span>Contacto</span><em class="mw-cta">Cotizar</em></div>
+                    <div class="mw-hero">
+                      <div class="mw-copy">
+                        <small>Nuevo</small>
+                        <div class="mw-h">Tu negocio, <em>listo para vender</em> en línea.</div>
+                        <p>Un texto corto que explica qué haces y por qué elegirte a ti.</p>
+                        <div class="mw-btns"><button type="button" class="mw-b1">Empezar</button><button type="button" class="mw-b2">Ver más</button></div>
+                      </div>
+                      <div class="mw-art"><div class="mw-card c1"></div><div class="mw-card c2"><i></i><i></i><i></i></div></div>
+                    </div>
+                    <div class="mw-row"><div></div><div></div><div></div></div>
+                  </div>
+                  <div class="mw-tool"><span>Prueba un color</span>
+                    <button type="button" class="on" style="--c:#4E1E86" data-c="#4E1E86" aria-label="Morado"></button>
+                    <button type="button" style="--c:#0E7C66" data-c="#0E7C66" aria-label="Verde"></button>
+                    <button type="button" style="--c:#E4572E" data-c="#E4572E" aria-label="Naranja"></button>
+                    <button type="button" style="--c:#1F4FE0" data-c="#1F4FE0" aria-label="Azul"></button>
+                  </div>
+                </div>
+              </div>
+        </div></div><div class="base"></div></div>
+        <div class="acc">
+          <div class="acc-item open">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="true" aria-controls="tpp0" id="tpb0">Página corporativa<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tpp0" role="region" aria-labelledby="tpb0"><div><div class="acc-inner"><p>El sitio de tu empresa: qué haces, por qué confiar en ti y cómo escribirte. Pensado para quien te busca desde el celular.</p></div></div></div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="tpp1" id="tpb1">Rediseño de tu página actual<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tpp1" role="region" aria-labelledby="tpb1"><div><div class="acc-inner"><p>Si ya tienes sitio y se quedó atrás, lo rehacemos conservando lo que funciona y cuidando las direcciones que Google ya conoce.</p></div></div></div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="tpp2" id="tpb2">Página para una campaña<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tpp2" role="region" aria-labelledby="tpb2"><div><div class="acc-inner"><p>Una sola página para un producto, un proyecto o un lanzamiento, con un único paso claro: escribirte, cotizar o comprar.</p></div></div></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="ns-sec" aria-labelledby="dw-incl-t">
@@ -1265,7 +1309,47 @@ input,textarea{cursor:text}
         <h2 id="dw-incl-t"><span class="dim">Lo que va</span> en cada proyecto</h2>
         <p>Sin extras que no usas. Esto es lo que lleva cualquier sitio que hacemos, sea de cinco páginas o de cincuenta.</p>
       </div>
-      <ul class="dw-grid">
+      <div class="devices">
+        <article class="dev">
+          <span class="badge"><svg><use href="#i-laptop"/></svg>Escritorio</span>
+          <h3>Donde se decide</h3>
+          <p>Ahí te comparan, leen con calma y te escriben. Ahí se cierra el negocio.</p>
+          <div class="stagebox">
+            <div class="laptop" aria-hidden="true">
+              <div class="lid"><span class="cam"></span>
+                <div class="screen"><div class="chrome"><i></i><i></i><i></i><span class="url">CS Travel Group · Empresas</span></div>
+                  <div class="page-shot"><img src="/assets/inicio/trabajo-cstravel-empresas.webp" alt="Página para empresas de CS Travel Group vista en computador" loading="lazy"></div>
+                </div>
+              </div>
+              <div class="base"></div>
+            </div>
+          </div>
+        </article>
+        <article class="dev">
+          <span class="badge"><svg><use href="#i-phone"/></svg>Celular</span>
+          <h3>Donde te descubren</h3>
+          <p>Un enlace por WhatsApp, una búsqueda rápida. Tiene que cargar y convencer en segundos.</p>
+          <div class="stagebox">
+            <div class="phone" aria-hidden="true">
+              <span class="island"></span>
+              <div class="scr">
+                <div class="ms">
+                  <div class="ms-status"><span>9:41</span></div>
+                  <div class="ms-nav"><b>CS TRAVEL</b><span>Hablemos hoy</span></div>
+                  <div class="ms-body">
+                    <span class="ms-k">Agencia de viajes empresariales</span>
+                    <span class="ms-h">Convierte los viajes en tu mayor estrategia <mark>de retorno.</mark></span>
+                    <span class="ms-p">Un beneficio de viajes que retiene a tus clientes y genera ingresos pasivos para tu empresa.</span>
+                    <span class="ms-btn">Quiero saber más</span>
+                  </div>
+                  <div class="ms-img"><img src="/assets/inicio/trabajo-cstravel-empresas.webp" alt="Página para empresas de CS Travel Group vista en celular" loading="lazy"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <ul class="dw-grid dw-lista">
         <li><h3>Diseño a medida</h3><p>Nada de plantillas compradas. La estructura, la tipografía y el color salen de tu marca, no de cambiarle los colores a algo que ya existe.</p></li>
         <li><h3>Rápida de verdad</h3><p>Imágenes del tamaño justo, sin librerías que no aportan y fuentes que no bloquean. Medida con datos, en datos móviles, no a ojo.</p></li>
         <li><h3>Impecable en cada pantalla</h3><p>Se revisa en celulares, tablets y computadores reales. Textos que se leen sin zoom y botones del tamaño de un dedo.</p></li>
@@ -1280,11 +1364,62 @@ input,textarea{cursor:text}
         <h2 id="dw-tienda-t"><span class="dim">Tiendas virtuales</span> para vender desde Barranquilla</h2>
         <p>Si lo que necesitas es vender por internet, tu tienda virtual o ecommerce se diseña igual que el resto del sitio: desde cero, con tu marca y pensada para que la compra se termine. Vendes en Barranquilla, en toda Colombia o afuera.</p>
       </div>
-      <ul class="dw-grid">
-        <li><h3>Un catálogo que se recorre fácil</h3><p>Productos, categorías y filtros ordenados para que tu cliente encuentre lo que busca en pocos toques, también desde el celular.</p></li>
-        <li><h3>Pago en línea, sin vueltas</h3><p>Conectada a la pasarela de pagos que elijas y con una compra corta: menos pasos entre el carrito y el pago, menos carritos abandonados.</p></li>
-        <li><h3>Inventario y pedidos en orden</h3><p>Cada venta descuenta del inventario y el pedido te llega completo. Si ya llevas tus ventas en otro sistema, la tienda se conecta con él.</p></li>
-      </ul>
+      <div class="features dw-feat flip">
+        <div class="laptop"><div class="lid"><span class="cam"></span><div class="screen">
+<div class="pane on" aria-label="Ejemplo interactivo de un panel de software">
+                <div class="sw" id="sw">
+                  <div class="sw-side">
+                    <span class="lg">t.</span>
+                    <button type="button" class="on" aria-label="Resumen"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></g></svg></button>
+                    <button type="button" aria-label="Pedidos"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+                    <button type="button" aria-label="Clientes"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></g></svg></button>
+                    <button type="button" aria-label="Ajustes"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g></svg></button>
+                    <div class="sw-colors" role="group" aria-label="Color del panel">
+                      <button type="button" class="on" style="--c:#4E1E86" data-c="#4E1E86" aria-label="Morado"></button>
+                      <button type="button" style="--c:#0E7C66" data-c="#0E7C66" aria-label="Verde"></button>
+                      <button type="button" style="--c:#E4572E" data-c="#E4572E" aria-label="Naranja"></button>
+                      <button type="button" style="--c:#1F4FE0" data-c="#1F4FE0" aria-label="Azul"></button>
+                    </div>
+                  </div>
+                  <div class="sw-main">
+                    <div class="sw-head">
+                      <b>Resumen<small>Panel de pedidos · datos de ejemplo</small></b>
+                      <div class="sw-tabs" role="tablist">
+                        <button type="button" class="on" data-r="sem">Semana</button><button type="button" data-r="mes">Mes</button><button type="button" data-r="ano">Año</button>
+                      </div>
+                    </div>
+                    <div class="sw-kpis">
+                      <div class="sw-kpi dark"><span>Ingresos</span><b data-k="0">$8,4 M</b><em data-k="1">+9 %</em></div>
+                      <div class="sw-kpi"><span>Pedidos</span><b data-k="2">128</b><em data-k="3">+12 %</em></div>
+                      <div class="sw-kpi"><span>Clientes nuevos</span><b data-k="4">36</b><em data-k="5">+4</em></div>
+                    </div>
+                    <div class="sw-bottom">
+                      <div class="sw-chart"><span>Pedidos por día</span><div class="sw-bars" id="swBars"></div><div class="sw-days" id="swDays"></div></div>
+                      <div class="sw-list"><span>Últimos pedidos</span>
+                        <div class="sw-row"><span><b>#1042</b><small>Bogotá</small></span><span class="sw-pill ok">Pagado</span></div>
+                        <div class="sw-row"><span><b>#1041</b><small>Medellín</small></span><span class="sw-pill wait">Pendiente</span></div>
+                        <div class="sw-row"><span><b>#1040</b><small>Barranquilla</small></span><span class="sw-pill new">Nuevo</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </div></div><div class="base"></div></div>
+        <div class="acc">
+          <div class="acc-item open">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="true" aria-controls="tdp0" id="tdb0">Un catálogo que se recorre fácil<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tdp0" role="region" aria-labelledby="tdb0"><div><div class="acc-inner"><p>Productos, categorías y filtros ordenados para que tu cliente encuentre lo que busca en pocos toques, también desde el celular.</p></div></div></div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="tdp1" id="tdb1">Pago en línea, sin vueltas<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tdp1" role="region" aria-labelledby="tdb1"><div><div class="acc-inner"><p>Conectada a la pasarela de pagos que elijas y con una compra corta: menos pasos entre el carrito y el pago, menos carritos abandonados.</p></div></div></div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="tdp2" id="tdb2">Inventario y pedidos en orden<span class="ic"><svg><use href="#i-chev"/></svg></span></button></h3>
+            <div class="acc-panel" id="tdp2" role="region" aria-labelledby="tdb2"><div><div class="acc-inner"><p>Cada venta descuenta del inventario y el pedido te llega completo. Si ya llevas tus ventas en otro sistema, la tienda se conecta con él.</p></div></div></div>
+          </div>
+        </div>
+      </div>
       <p class="dw-mas">¿Tu tienda cabe en una plataforma que ya existe? Es lo más rápido y económico, y te lo decimos. Si necesita más, como un portal para mayoristas o tus propias reglas de precios, <a href="/software-a-medida/">la hacemos a medida <svg><use href="#i-arrow"/></svg></a></p>
     </section>
 
@@ -1533,6 +1668,110 @@ input,textarea{cursor:text}
     }
   })();
 </script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* ---------- Carrusel: las capturas se esconden detrás de la tablet ---------- */
+  var car=document.getElementById('car');
+  var base=[].slice.call(car.querySelectorAll('.ci')),N=base.length;
+  base.forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');car.appendChild(c)});
+  var items=[].slice.call(car.querySelectorAll('.ci')),M=items.length,act=0,vis=N<=3?1:2;
+  var capName=document.getElementById('capName'),capKind=document.getElementById('capKind'),capCaso=document.getElementById('capCaso'),cap=capName.closest('.car-cap');
+  // ancho real de la tablet (--aw es proporcional a la pantalla en computador)
+  function aw(){return items[0].offsetWidth||600}
+  function layout(){
+    var w=aw();
+    items.forEach(function(it,i){
+      var d=((i-act)%M+M)%M;if(d>M/2)d-=M;
+      var ad=Math.abs(d),sg=d<0?-1:1;
+      var s=[1,.72,.52,.4][Math.min(ad,3)];
+      var x=[0,.56,.94,1.2][Math.min(ad,3)]*w*sg;
+      it.style.transform='translate(-50%,-50%) translateX('+x+'px) scale('+s+')';
+      // el que deja el centro se achica más rápido y va detrás: si no, por un instante es más grande que el que entra
+      // y se asoma debajo de él (se veía la franja de CS Travel bajo Thallo)
+      if(it.classList.contains('on')&&ad!==0){it.style.transitionDuration='.5s,.4s,.4s';clearTimeout(it._t);it._t=setTimeout(function(){it.style.transitionDuration=''},900)}
+      it.style.zIndex=String(ad===0?10:(it.classList.contains('on')?6:10-ad));
+      // con tres proyectos se ven los tres (uno a cada lado), sin repetir ninguno
+      it.style.opacity=ad>vis?'0':'1';
+      it.style.pointerEvents=ad>vis?'none':'auto';
+      it.classList.toggle('on',ad===0);
+    });
+  }
+  function caption(){
+    var it=items[act];
+    cap.classList.add('swap');
+    setTimeout(function(){capName.textContent=it.dataset.name;capKind.textContent=it.dataset.kind;if(capCaso&&it.dataset.caso)capCaso.href=it.dataset.caso;cap.classList.remove('swap')},260);
+  }
+  function go(d){act=((act+d)%M+M)%M;layout();caption()}
+  function goTo(i){var d=((i-act)%M+M)%M;if(d>M/2)d-=M;if(d)go(d)}
+  // deslizar con el dedo (o arrastrar con el mouse): cada pasada mueve un proyecto, y se pueden encadenar rápido
+  var sx=null,sy=0,swiped=false;
+  car.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY;swiped=false});
+  car.addEventListener('pointermove',function(e){
+    if(sx===null)return;
+    var dx=e.clientX-sx;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(e.clientY-sy)){go(dx<0?1:-1);restart();swiped=true;sx=null}
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(t){car.addEventListener(t,function(){sx=null})});
+  car.addEventListener('dragstart',function(e){e.preventDefault()});
+  items.forEach(function(it,i){it.addEventListener('click',function(){if(swiped){swiped=false;return}if(!it.classList.contains('on')){goTo(i);restart()}})});
+  document.getElementById('carNext').addEventListener('click',function(){go(1);restart()});
+  document.getElementById('carPrev').addEventListener('click',function(){go(-1);restart()});
+  var carTimer=null,paused=false;
+  function restart(){clearInterval(carTimer);if(reduce)return;carTimer=setInterval(function(){if(!paused&&!document.hidden)go(1)},4000)}
+  car.addEventListener('mouseenter',function(){paused=true});
+  car.addEventListener('mouseleave',function(){paused=false});
+  window.addEventListener('resize',layout);
+  layout();restart();
+
+  /* ---------- Maquetas ---------- */
+  function stopAuto(){}
+  var mw=document.getElementById('mw');
+  // software: pestañas, barras y menú lateral
+  var swData={
+    sem:{t:'Pedidos por día',k:['$8,4 M','+9 %','128','+12 %','36','+4'],l:['L','M','M','J','V','S','D'],v:[14,19,17,23,21,29,25]},
+    mes:{t:'Pedidos por semana',k:['$36,2 M','+14 %','534','+18 %','142','+22'],l:['S1','S2','S3','S4'],v:[118,126,139,151]},
+    ano:{t:'Pedidos por mes',k:['$412 M','+31 %','6.180','+27 %','1.630','+240'],l:['E','F','M','A','M','J','J','A','S','O','N','D'],v:[380,402,455,470,498,512,530,541,560,584,601,647]}
+  };
+  var swEl=document.getElementById('sw'),bars=document.getElementById('swBars'),days=document.getElementById('swDays');
+  function swRender(key){
+    var d=swData[key],max=Math.max.apply(null,d.v);
+    swEl.querySelector('.sw-chart>span').textContent=d.t;
+    swEl.querySelectorAll('[data-k]').forEach(function(el){el.textContent=d.k[+el.dataset.k]});
+    bars.innerHTML=d.v.map(function(v,i){return '<button type="button" data-v="'+v+' pedidos"'+(i===d.v.length-1?' class="on"':'')+'><i style="--h:0%"></i></button>'}).join('');
+    days.innerHTML=d.l.map(function(l){return '<span>'+l+'</span>'}).join('');
+    requestAnimationFrame(function(){requestAnimationFrame(function(){
+      bars.querySelectorAll('button').forEach(function(b,i){var h=Math.round(d.v[i]/max*100)+'%';b.style.setProperty('--h',h);b.querySelector('i').style.setProperty('--h',h)});
+    })});
+    bars.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){bars.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});stopAuto()})});
+  }
+  swEl.querySelectorAll('.sw-tabs button').forEach(function(b){b.addEventListener('click',function(){
+    swEl.querySelectorAll('.sw-tabs button').forEach(function(x){x.classList.toggle('on',x===b)});swRender(b.dataset.r);stopAuto();
+  })});
+  swEl.querySelectorAll('.sw-side>button').forEach(function(b){b.addEventListener('click',function(){
+    swEl.querySelectorAll('.sw-side>button').forEach(function(x){x.classList.toggle('on',x===b)});stopAuto();
+  })});
+  swRender('sem');
+  [].slice.call(document.querySelectorAll('.mw-tool button,.sw-colors button')).forEach(function(b){b.addEventListener('click',function(){
+    b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    (b.closest('#mw')||swEl).style.setProperty('--acc',b.dataset.c);
+  })});
+
+  /* ---------- Acordeones: uno abierto a la vez y el panel siempre del mismo alto ---------- */
+  [].slice.call(document.querySelectorAll('.dw-feat .acc')).forEach(function(box){
+    var items=[].slice.call(box.querySelectorAll('.acc-item'));
+    function open(i){items.forEach(function(it,j){it.classList.toggle('open',j===i);it.querySelector('.acc-btn').setAttribute('aria-expanded',j===i)})}
+    function lock(){
+      var cur=items.findIndex(function(x){return x.classList.contains('open')}),max=0;
+      box.style.minHeight='';box.classList.add('measure');
+      items.forEach(function(_,i){open(i);max=Math.max(max,box.offsetHeight)});
+      open(cur);void box.offsetHeight;box.classList.remove('measure');box.style.minHeight=max+'px';
+    }
+    items.forEach(function(it,i){it.querySelector('.acc-btn').addEventListener('click',function(){open(i)})});
+    lock();window.addEventListener('resize',lock);if(document.fonts)document.fonts.ready.then(lock);
+  });
+})();
+  </script>
 <script src="/assets/luz.js?v=20261027" defer></script>
 </body>
 </html>
