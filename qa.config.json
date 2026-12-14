@@ -1,0 +1,25 @@
+{
+  "siteName": "kaivastudio.com",
+  "requireRobots": true,
+  "requireSitemap": true,
+  "requireLlmsTxt": true,
+  "requireConsent": true,
+  "consentScript": "consentimiento.js",
+  "consentAttribute": "data-kv-cookies",
+  "requireJsonLd": true,
+  "requireCanonical": true,
+  "requireOpenGraph": true,
+  "requireViewport": true,
+  "maxImageKb": 500,
+  "maxHtmlKb": 250,
+  "forbiddenColors": ["#94a3b8"],
+  "forbiddenHrefPatterns": [
+    "^/(?:diagnostico|monitor)/?$"
+  ],
+  "forbiddenTextPatterns": [
+    "diagn[oó]stico\\s+gratis",
+    "la\\s+consulta\\s+es\\s+gratis"
+  ],
+  "blogDir": "blog",
+  "ignoreDirs": [".git", ".github", ".claude", ".agents", "_site", "node_modules", "tool", "anterior", "nueva"]
+}
