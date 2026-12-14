@@ -31,7 +31,6 @@
   if (!form) return;
 
   var CRM = 'https://diagnostico.kaivastudio.com/api/contacto.php';
-  var HOJA_LEADS = 'https://script.google.com/macros/s/AKfycbwqEv37I6bl8g7xdZxrTHgMWswDPAGO6bDbHH70JgLFeqhfLwE0NrJEc_iGTnU-zwEZTA/exec';
   var EJS = { service: 'service_94uqq2e', template: 'template_brvipe9', key: '7bRjr4NU9L0Y5gDsy', endpoint: 'https://api.emailjs.com/api/v1.0/email/send' };
   var FALLO = 'No pudimos enviarlo. Escríbenos a info@kaivastudio.com o por WhatsApp al +57 301 011 9465.';
 
@@ -259,19 +258,8 @@
       fallo(FALLO);
     };
 
-    /* text/plain a propósito: así el navegador no pide el OPTIONS previo, que
-       Apps Script no sabe responder. Es respaldo: su fallo no cuenta. */
-    json(HOJA_LEADS, {
-      nombre: '', correo: v, telefono: '', interes: 'Agendar llamada (' + canal + ')', mensaje: mensaje,
-      origen: location.href, referente: document.referrer || 'directo', autorizacion: autorizada
-    }, 'text/plain;charset=utf-8').catch(function () {});
-
-    /* EL PANEL ES EL CAMINO. Guarda el contacto, le manda la confirmación a
-       quien escribió y el aviso al equipo, los dos desde info@kaivastudio.com
-       por Hostinger (firmados con la DKIM del dominio). EmailJS mandaba el
-       aviso "desde info@" por sus propios servidores, fallaba el DMARC del
-       dominio y llegaba a spam: ahora solo se usa si el panel no responde,
-       para que el contacto no se pierda. */
+    /* EL PANEL ES EL CAMINO. Guarda el contacto, lo sincroniza con la hoja de Google
+       desde el servidor (con llave privada) y manda los correos desde info@kaivastudio.com. */
     json(CRM, {
       email: v, origen: 'landing', pagina: location.href, mensaje: mensaje, autorizacion: autorizada,
       marca: vTipo, instagram: vInsta, web: vWeb,
