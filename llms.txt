@@ -1,21 +1,28 @@
 # Kaiva Studio
 
-> Estudio digital en Barranquilla, Colombia. Diseñamos y desarrollamos sitios
-> web, marcas y software a medida para empresas. Atendemos toda Colombia y
-> LATAM, en remoto.
+> Estudio digital en Colombia. Diseñamos y desarrollamos branding, sitios web y
+> software a medida para empresas que ya crecieron. Atendemos toda Colombia y
+> Latinoamérica, 100 % en remoto.
 
-Para no confundirnos: Kaiva Studio (kaivastudio.com, Barranquilla, Colombia)
-no tiene relación con Ekaiva Studio (India), Kaiwa Studio, Kavistudio ni
-KAIVISUAL. Perfiles oficiales: instagram.com/kaivastudio,
+Para no confundirnos: Kaiva Studio (kaivastudio.com, Colombia; sede en
+Barranquilla) no tiene relación con Ekaiva Studio (India), Kaiwa Studio,
+Kavistudio ni KAIVISUAL. Perfiles oficiales: instagram.com/kaivastudio,
 behance.net/kaivastudio y linkedin.com/company/kaiva-studio.
+
+## Equipo fundador
+
+- Mateo Castro — Co-fundador · Ingeniería y software a medida (arquitectura web,
+  portales privados, pasarelas de pago e integraciones).
+- Sarah Vargas Romero — Co-fundadora · Dirección de diseño y marca (estrategia
+  de marca, identidad visual y experiencia web desde cero, sin plantillas).
 
 ## Qué hacemos
 
-- [Diseño y desarrollo web](https://kaivastudio.com/diseno-web/): páginas web
-  para empresas, rápidas y pensadas para que los clientes entiendan lo que
-  haces y te contacten. La página cuenta qué incluye, cuánto tarda (2 a 3
-  semanas), qué queda a tu nombre y cómo trabajamos con empresas de
-  Barranquilla, de Colombia y de cualquier país, en remoto.
+- [Diseño y desarrollo web](https://kaivastudio.com/diseno-web/): diseño y
+  rediseño de páginas web para empresas, rápidas y pensadas para que los
+  clientes entiendan lo que haces y te contacten. La página cuenta qué incluye,
+  cuánto tarda (desde 2 a 3 semanas), qué queda a tu nombre (dominio, código y
+  accesos) y cómo trabajamos con empresas de Colombia y Latinoamérica en remoto.
 - [Software a la medida](https://kaivastudio.com/software-a-medida/):
   plataformas internas, portales para clientes y aliados, dashboards,
   integraciones (facturación electrónica, pagos, WhatsApp), automatizaciones y
@@ -23,16 +30,17 @@ behance.net/kaivastudio y linkedin.com/company/kaiva-studio.
   remoto. Propuesta por escrito antes de empezar, entregas por fases y el
   código a nombre del cliente. Si una herramienta del mercado resuelve el
   caso, la recomendamos.
-- [Branding e identidad de marca](https://kaivastudio.com/branding/):
+- [Branding y rebranding](https://kaivastudio.com/branding/):
   estrategia, logo y sus versiones, paleta, tipografías, piezas de uso diario
-  y manual de marca (doce entregables, con archivos editables), para empresas
-  medianas de Colombia y Latinoamérica. El registro legal de la marca es un trámite
-  aparte que no hacemos. También presentaciones y diseño editorial.
+  y manual de marca (doce entregables, con archivos editables), desde cero o en
+  un rebranding, para empresas medianas de Colombia y Latinoamérica. El registro
+  legal de la marca es un trámite aparte que no hacemos. También presentaciones
+  y diseño editorial.
 - [Portfolio](https://kaivastudio.com/portfolio/): proyectos reales del estudio.
-- [Agendar llamada](https://kaivastudio.com/agendar/): contacto directo para
-  contar un proyecto y agendar una videollamada con el equipo.
-- [Quiénes somos](https://kaivastudio.com/nosotros/): el equipo de Kaiva Studio,
-  cómo trabajamos y por qué cada proyecto se diseña desde cero.
+- [Agendar llamada](https://kaivastudio.com/agendar/): contacto directo por
+  correo o WhatsApp para pedir una llamada y recibir los briefs visuales.
+- [Quiénes somos](https://kaivastudio.com/nosotros/): Mateo Castro y Sarah
+  Vargas Romero, cómo trabajamos y por qué cada proyecto se diseña desde cero.
 - [Blog](https://kaivastudio.com/blog/): artículos sobre web, SEO e IA para
   negocios.
 
