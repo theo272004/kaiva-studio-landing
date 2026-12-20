@@ -139,6 +139,19 @@
     '.kv-mas input::placeholder{color:rgba(255,255,255,.62)}',
     '.kv-mas input:focus{border-color:#fff;background:rgba(255,255,255,.14)}',
     '.kv-mas.listo{display:none}',
+    /* Lo que sigue: al recibir el correo, la persona dice qué necesita y abre su brief ahí mismo.
+       Tres casillas iguales sobre la misma línea del formulario; blancas, como la píldora del correo. */
+    '.kv-sig{display:none;width:min(460px,100%);text-align:center}',
+    '.kv-sig.abierto{display:block;animation:kvAbre .45s cubic-bezier(.16,1,.3,1) .7s both}',
+    '.kv-sig b{display:block;font-size:17px;font-weight:600;letter-spacing:-.01em;color:#fff}',
+    '.kv-sig p{margin:4px 0 14px;font-size:13.5px;line-height:1.45;color:#fff;opacity:.85}',
+    '.kv-sig ul{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0;padding:0;list-style:none}',
+    '.kv-sig li{display:flex}',
+    '.kv-sig a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:16px 8px 14px;border-radius:18px;background:#fff;color:#080808;font-size:14px;font-weight:600;line-height:1.2;text-decoration:none;outline:2px solid transparent;outline-offset:2px;transition:transform .35s cubic-bezier(.16,1,.3,1),outline-color .25s}',
+    '.kv-sig a:hover,.kv-sig a:focus-visible{transform:translateY(-3px);outline-color:#fff}',
+    '.kv-sig svg{width:44px;height:44px;fill:none;stroke:#4E1E86;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}',
+    '.kv-sig small{display:block;margin-top:12px;font-size:12.5px;color:#fff;opacity:.85}',
+    '@media (prefers-reduced-motion:reduce){.kv-sig.abierto{animation:none}.kv-sig a{transition:none}}',
     '@media (prefers-reduced-motion:reduce){.kv-mas.abierto{animation:none}}',
     '@media (prefers-reduced-motion:reduce){.mail-form .kv-ok,.mail-form .kv-ok path,.mail-form .kv-ok svg,.mail-form.kv-enviado input,.mail-form.kv-enviado button{transition:none}.mail-form .kv-ok svg{transform:none}.kv-sello{animation:none;opacity:1;transform:rotate(-12deg)}.mail-form.kv-error{animation:none}}'
   ].join('');
@@ -173,6 +186,45 @@
   ok.innerHTML = '<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="13"/><path d="M7.5 13.5l3.6 3.4 7.4-7.8"/></svg><span>¡Recibido! Te escribimos pronto.</span>';
   form.appendChild(ok);
 
+  /* ---------- Lo que sigue: el brief, enseguida ----------
+     Quien escribe a cualquier hora no tiene que esperar a que alguien le mande el brief: aquí mismo dice
+     qué necesita y lo abre. El panel devuelve el enlace personal de cada uno (las respuestas caen en su
+     ficha); si no llegó, van los generales, que piden el nombre al final. Se abre en otra pestaña para que
+     esta página se quede donde estaba. */
+  var BRIEFS = {
+    marca: 'https://diagnostico.kaivastudio.com/brief/marca/',
+    web: 'https://diagnostico.kaivastudio.com/brief/web/',
+    ambos: 'https://diagnostico.kaivastudio.com/brief/marca-y-web/'
+  };
+  var DIBUJOS = {
+    /* una etiqueta de marca, una ventana de página, y las dos juntas */
+    marca: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h13l15 15-11 11L8 19z"/><circle cx="14" cy="14" r="2.4"/></svg>',
+    web: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="8" width="30" height="24" rx="5"/><path d="M5 16h30M11 12h.1M15.5 12h.1"/></svg>',
+    ambos: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="5" width="27" height="21" rx="4.5"/><path d="M3 12h27M8.5 8.6h.1M12.5 8.6h.1"/><path d="M19 19h9l9 9-8 8-10-10z" fill="#fff"/><circle cx="24.5" cy="24.5" r="1.9"/></svg>'
+  };
+  var sig = document.createElement('div');
+  sig.className = 'kv-sig';
+  sig.innerHTML = '<b>¿Adelantamos mientras te escribimos?</b>' +
+    '<p>Dinos qué necesitas. Toma unos minutos y casi todo se elige con imágenes.</p>' +
+    '<ul>' +
+    '<li><a data-brief="marca" target="_blank" rel="noopener">' + DIBUJOS.marca + '<span>Mi marca</span></a></li>' +
+    '<li><a data-brief="web" target="_blank" rel="noopener">' + DIBUJOS.web + '<span>Mi página</span></a></li>' +
+    '<li><a data-brief="ambos" target="_blank" rel="noopener">' + DIBUJOS.ambos + '<span>Las dos</span></a></li>' +
+    '</ul>' +
+    '<small>Lo que respondas se guarda solo. Puedes seguir después.</small>';
+  mas.parentNode.insertBefore(sig, mas.nextSibling);
+  function ofrecerBrief(enlaces) {
+    [].forEach.call(sig.querySelectorAll('a[data-brief]'), function (a) {
+      var cual = a.getAttribute('data-brief');
+      var u = enlaces && typeof enlaces[cual] === 'string' && enlaces[cual].indexOf('https://diagnostico.kaivastudio.com/brief/') === 0 ? enlaces[cual] : BRIEFS[cual];
+      a.href = u;
+      a.addEventListener('click', function () {
+        if (typeof window.gtag === 'function') window.gtag('event', 'brief_abrir', { cual: cual, pagina: location.pathname });
+      });
+    });
+    sig.classList.add('abierto');
+  }
+
   function despegar() {
     if (quieto || !btn) return;
     var r = btn.getBoundingClientRect();
@@ -194,11 +246,12 @@
     n.appendChild(s);
   }
 
-  function listo(esBot) {
+  function listo(esBot, enlaces) {
     despegar();
     form.classList.add('kv-enviado');
     mas.classList.add('listo');
     sellar();
+    if (!esBot) ofrecerBrief(enlaces);
     nota.textContent = 'Listo, recibimos tu correo. Te escribimos el mismo día o el siguiente, de lunes a viernes.';
     /* Al bot se le finge el éxito, pero no se cuenta como contacto (2026-10-25, auditoría:
        el campo trampa disparaba generate_lead e inflaba las conversiones de Analytics). */
@@ -250,10 +303,10 @@
     };
 
     /* Se cierra el envío con éxito o con el aviso de escribir por WhatsApp. */
-    var cerrar = function (bien) {
+    var cerrar = function (bien, enlaces) {
       btn.classList.remove('kv-enviando');
       btn.removeAttribute('aria-label');
-      if (bien) { listo(); return; }
+      if (bien) { listo(false, enlaces); return; }
       btn.disabled = false;
       btn.textContent = etiqueta;
       fallo(FALLO);
@@ -272,12 +325,17 @@
        aviso "desde info@" por sus propios servidores, fallaba el DMARC del
        dominio y llegaba a spam: ahora solo se usa si el panel no responde,
        para que el contacto no se pierda. */
-    json(CRM, {
+    /* El panel responde además con el brief de esta persona (ver «Lo que sigue», arriba). Si la respuesta no
+       se puede leer, el contacto igual quedó guardado: se sigue con los enlaces generales. */
+    fetch(CRM, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
       email: v, origen: 'landing', pagina: location.href, mensaje: mensaje, autorizacion: autorizada,
       marca: vTipo, instagram: vInsta, web: vWeb,
       utm_source: canal, utm_medium: leer('kv_utm_med'), utm_campaign: leer('kv_utm_camp'),
       referente: document.referrer || 'directo'
-    }).then(function () { cerrar(true); }, function () {
+    }) }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json().then(function (d) { return d && d.briefs; }, function () { return null; });
+    }).then(function (enlaces) { cerrar(true, enlaces); }, function () {
       json(EJS.endpoint, {
         service_id: EJS.service, template_id: EJS.template, user_id: EJS.key,
         template_params: {
