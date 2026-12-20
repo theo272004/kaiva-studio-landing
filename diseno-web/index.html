@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta http-equiv="Cache-Control" content="no-cache">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <script src="/assets/idioma.js?v=20261130"></script>
+  <script src="/assets/idioma.js?v=20261223"></script>
   <!-- Google Analytics 4 (G-BD6VDCSQDC). Es la misma propiedad del sitio
        anterior, recuperada del commit f259fa1: se perdió al pasar de React a
        HTML estático y el sitio estuvo meses sin medir nada.
@@ -1035,6 +1035,7 @@ input,textarea{cursor:text}
 .final .final-core .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 @media (max-width:900px){.dw-grid,.dw-linea{grid-template-columns:repeat(2,minmax(0,1fr))}.dw-pasos{grid-template-columns:repeat(2,minmax(0,1fr))}.dw-local{grid-template-columns:1fr}}
 @media (max-width:640px){.dw-casos,.dw-grid,.dw-linea,.dw-pasos{grid-template-columns:1fr}.dw-local ul{grid-template-columns:1fr}.dw-local{padding:28px 20px}}
+.dw-linea p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 </style>
   <script type="application/ld+json">
 {
@@ -1143,7 +1144,7 @@ input,textarea{cursor:text}
           "name": "¿Trabajan con empresas fuera de Colombia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Estamos en Barranquilla y trabajamos 100 % en remoto con empresas de Colombia y del resto de Latinoamérica, por videollamada, correo y WhatsApp. La diferencia horaria es de pocas horas: las reuniones caen dentro de la jornada de los dos lados."
+            "text": "Sí. Estamos en Colombia y trabajamos 100 % en remoto con empresas de toda Latinoamérica, por videollamada, correo y WhatsApp. La diferencia horaria es de pocas horas: las reuniones caen dentro de la jornada de los dos lados."
           }
         },
         {
@@ -1284,10 +1285,9 @@ input,textarea{cursor:text}
         <div>
           <h2 id="dw-local-t"><span class="dim">Desde Colombia,</span> 100&nbsp;% en remoto</h2>
           <p>Somos un estudio colombiano y trabajamos con empresas de Colombia y Latinoamérica por videollamada, correo y WhatsApp. La diferencia horaria es de pocas horas: las reuniones caen dentro de la jornada de los dos lados.</p>
-          <p>¿Tu empresa está en Barranquilla o en la Costa? Mira cómo trabajamos el <a href="/diseno-web-barranquilla/">diseño de páginas web en Barranquilla</a>.</p>
         </div>
         <ul>
-          <li><b>Desde Barranquilla</b><span>Atlántico, Colombia</span></li>
+          <li><b>Toda Latinoamérica</b><span>Por videollamada</span></li>
           <li><b>Lunes a viernes</b><span>8:00 a.&nbsp;m. – 6:00 p.&nbsp;m. (hora de Colombia)</span></li>
           <li><b>WhatsApp</b><span><a href="https://wa.me/573010119465" target="_blank" rel="noopener">+57 301 011 9465</a></span></li>
           <li><b>Correo</b><span><a href="mailto:info@kaivastudio.com">info@kaivastudio.com</a></span></li>
@@ -1304,9 +1304,9 @@ input,textarea{cursor:text}
         <li><time>Abril de 2015</time><h3>El celular pasó a mandar</h3><p>Google empezó a usar la adaptación a móvil para decidir quién sale primero. Miles de páginas que se veían bien en computador cayeron de un día para otro.</p></li>
         <li><time>Julio de 2018</time><h3>Sin candado, «No seguro»</h3><p>Chrome empezó a marcar como no seguras las páginas sin certificado: un cartel de advertencia delante de tu cliente.</p></li>
         <li><time>Junio de 2021</time><h3>La velocidad se volvió posición</h3><p>Cuánto tarda tu página en mostrarse, y si se mueve mientras carga, pasó a contar para el puesto que ocupas en Google.</p></li>
-        <li><time>Febrero de 2024</time><h3>Tu correo tiene que ir firmado</h3><p>Gmail y Yahoo empezaron a exigir SPF, DKIM y DMARC. Sin eso tus correos van a spam, y te enteras cuando un cliente dice que no le llegó nada.</p></li>
+        <li><time>Febrero de 2024</time><h3>Tu correo tiene que ir firmado</h3><p>Gmail y Yahoo empezaron a exigir SPF, DKIM y DMARC. Sin eso <a href="/blog/por-que-mis-correos-llegan-a-spam/">tus correos van a spam</a>, y te enteras cuando un cliente dice que no le llegó nada.</p></li>
         <li><time>Junio de 2025</time><h3>La accesibilidad pasó a ser ley</h3><p>En la Unión Europea las tiendas y servicios digitales tienen que ser accesibles, también los de fuera que vendan allá.</p></li>
-        <li><time>Ahora</time><h3>Responde una IA por ti</h3><p>Cada vez más gente le pregunta a ChatGPT en vez de buscar, y la respuesta se arma con lo que encuentra escrito de ti. Lo que no está donde la máquina lee, para la máquina no existe.</p></li>
+        <li><time>Ahora</time><h3>Responde una IA por ti</h3><p>Cada vez más gente le pregunta a ChatGPT en vez de buscar, y la respuesta se arma con <a href="/blog/seo-para-ia/">lo que encuentra escrito de ti</a>. Lo que no está donde la máquina lee, para la máquina no existe.</p></li>
       </ol>
       <p class="dw-mas">¿Tu página está al día? <a href="/agendar/">Cuéntanos cómo está y te decimos qué le falta. <svg><use href="#i-arrow"/></svg></a></p>
     </section>
@@ -1347,7 +1347,7 @@ input,textarea{cursor:text}
         </details>
         <details class="faq-item">
           <summary><h3>¿Trabajan con empresas fuera de Colombia?</h3><span class="ic" aria-hidden="true"><svg><use href="#i-chev"/></svg></span></summary>
-          <div class="faq-a"><p>Sí. Estamos en Barranquilla y trabajamos 100&nbsp;% en remoto con empresas de Colombia y del resto de Latinoamérica, por videollamada, correo y WhatsApp. La diferencia horaria es de pocas horas: las reuniones caen dentro de la jornada de los dos lados.</p></div>
+          <div class="faq-a"><p>Sí. Estamos en Colombia y trabajamos 100&nbsp;% en remoto con empresas de toda Latinoamérica, por videollamada, correo y WhatsApp. La diferencia horaria es de pocas horas: las reuniones caen dentro de la jornada de los dos lados.</p></div>
         </details>
         <details class="faq-item">
           <summary><h3>¿Quién es el dueño de la página al terminar?</h3><span class="ic" aria-hidden="true"><svg><use href="#i-chev"/></svg></span></summary>
@@ -1395,7 +1395,7 @@ input,textarea{cursor:text}
       </div>
     </div>
     <div class="legal">
-      <span>© 2026 Kaiva Studio · <a href="/diseno-web-barranquilla/">Diseño web en Barranquilla</a>, Colombia</span>
+      <span>© 2026 Kaiva Studio, Colombia · <a href="/diseno-web-barranquilla/">Diseño web en Barranquilla</a></span>
       <span><a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="/cookies/">Cookies</a> · <a href="/cookies/" data-kv-cookies>Preferencias de cookies</a></span>
     </div>
   </footer>
