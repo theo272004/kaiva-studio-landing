@@ -598,7 +598,7 @@ window.KV_EN = {
 "Página web, si tienen (opcional)":"Website, if you have one (optional)",
 "Páginas legales":"Legal pages",
 "Páginas web sin plantillas":"Websites without templates",
-"Kaiva Studio: marca, web y software a medida para empresas":"Kaiva Studio: Branding, Websites and Custom Software",
+"Diseño web, marca y software en Colombia | Kaiva Studio":"Web Design, Branding and Software in Colombia | Kaiva Studio",
 "Pago en línea, sin vueltas":"Online payment, no hassle",
 "Paleta":"Palette",
 "Paleta de color de la propuesta gráfica para ATEC":"Color palette from the visual proposal for ATEC",
