@@ -36,8 +36,8 @@
        se pegan las dos últimas palabras con un espacio que no se parte. -->
   <script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('p,li,dd,figcaption,blockquote,small,label,td,h1,h2,h3,.desc').forEach(function(e){var w=document.createTreeWalker(e,4),n,l=null;while(n=w.nextNode())if(n.nodeValue.trim())l=n;if(!l||e.textContent.trim().split(/\s+/).length<3)return;var o=l.nodeValue;l.nodeValue=o.replace(/ (\S+\s*)$/,'\u00a0$1');if(e.scrollWidth>e.clientWidth+1)l.nodeValue=o})})</script>
 
-  <title>Quiénes somos | Kaiva Studio, marca, web y software en Colombia</title>
-  <meta name="description" content="Conoce al equipo detrás de Kaiva Studio: diseño y programación desde cero, sin plantillas, y ves cada pantalla antes de construirla. Desde 2 a 3 semanas.">
+  <title>Quiénes somos | Kaiva Studio, estudio digital en Colombia</title>
+  <meta name="description" content="Conoce a Mateo Castro y Sarah Vargas Romero, fundadores de Kaiva Studio en Colombia: marca, diseño web y software a medida sin plantillas.">
   <link rel="canonical" href="https://kaivastudio.com/nosotros/">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="Quiénes somos | Kaiva Studio">
@@ -50,11 +50,25 @@
     "@type": "AboutPage",
     "@id": "https://kaivastudio.com/nosotros/#webpage",
     "url": "https://kaivastudio.com/nosotros/",
-    "name": "Quiénes somos | Kaiva Studio, marca, web y software en Colombia",
-    "description": "Conoce al equipo detrás de Kaiva Studio: diseño y programación desde cero, sin plantillas, y ves cada pantalla antes de construirla. Desde 2 a 3 semanas.",
+    "name": "Quiénes somos | Kaiva Studio, estudio digital en Colombia",
+    "description": "Conoce a Mateo Castro y Sarah Vargas Romero, fundadores de Kaiva Studio en Colombia: marca, diseño web y software a medida sin plantillas.",
     "inLanguage": "es-CO",
     "isPartOf": { "@id": "https://kaivastudio.com/#website" },
-    "about": { "@id": "https://kaivastudio.com/#studio" }
+    "about": {
+      "@id": "https://kaivastudio.com/#studio",
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Mateo Castro",
+          "jobTitle": "Co-fundador · Ingeniería y software a medida"
+        },
+        {
+          "@type": "Person",
+          "name": "Sarah Vargas Romero",
+          "jobTitle": "Co-fundadora · Dirección de diseño y marca"
+        }
+      ]
+    }
   }
   </script>
   <link rel="icon" href="/favicon.ico?v=20261006k" sizes="48x48">
@@ -1092,6 +1106,17 @@ input,textarea{cursor:text}
 .ns-badge small{font-size:.88em;font-weight:500;color:var(--ink-3)}
 @media (max-width:900px){.ns-row{grid-template-columns:1fr}.ns-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.ns-people{grid-template-columns:1fr}}
+.ns-founders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(28px,3.6vw,40px)}
+.ns-fcard{display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3vw,34px);border-radius:22px;background:var(--card);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .3s}
+.ns-fcard:hover{transform:translateY(-3px);border-color:rgba(122,63,201,.4)}
+.ns-fhead{display:flex;align-items:center;gap:14px}
+.ns-init{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font-size:15px;font-weight:600;letter-spacing:-.02em}
+.ns-fcard.v .ns-init{background:var(--violet)}
+.ns-fhead h3{font-size:clamp(20px,2vw,24px);font-weight:600;letter-spacing:-.03em;line-height:1.1;margin:0}
+.ns-role{display:block;margin-top:4px;font-size:13px;font-weight:500;color:var(--violet-text)}
+.ns-fcard p{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink-2)}
+.ns-direct{margin:18px 0 0;font-size:13.5px;color:var(--ink-2)}
+@media (max-width:760px){.ns-founders{grid-template-columns:1fr}}
 @media (max-width:700px){.ns-board{--g:3px;margin-top:80px}.ns-cell{border-radius:5px}.ns-card{position:relative;left:auto;top:auto;width:auto;height:auto;margin-top:8px;border-radius:16px;padding:18px}.ns-card b{font-size:18px}.ns-card span{font-size:13px}.ns-tag{left:8px;top:8px;font-size:11px;padding:4px 9px}.ns-hero{margin-top:-12px}}
 @media (max-width:480px){
   .ns-me{aspect-ratio:auto;min-height:440px}
@@ -1142,13 +1167,13 @@ input,textarea{cursor:text}
     <header class="hero ns-hero" id="nsHero">
       <div class="hglow" aria-hidden="true"></div>
       <div class="nsfs">
-        <button class="nsf" type="button" data-ql="mateo" tabindex="-1" aria-hidden="true" style="--i:0;--r:-5deg"><span class="nsf-doc"><span class="nsf-pv"><img src="/assets/inicio/ficha-mateo-min.webp?v=2" alt="" width="360" height="203" loading="lazy"></span><span class="nsf-ext">PNG</span></span><b>Código.png</b><small>Desarrollo web</small></button>
-        <button class="nsf" type="button" data-ql="disenadora" tabindex="-1" aria-hidden="true" style="--i:1;--r:4deg"><span class="nsf-doc"><span class="nsf-pv"><img src="/assets/inicio/ficha-disenadora-min.webp?v=2" alt="" width="360" height="203" loading="lazy"></span><span class="nsf-ext">PNG</span></span><b>Diseño.png</b><small>Diseño gráfico</small></button>
+        <button class="nsf" type="button" data-ql="mateo" tabindex="-1" aria-hidden="true" style="--i:0;--r:-5deg"><span class="nsf-doc"><span class="nsf-pv"><img src="/assets/inicio/ficha-mateo-min.webp?v=2" alt="" width="360" height="203" loading="lazy"></span><span class="nsf-ext">PNG</span></span><b>Código.png</b><small>Web y software</small></button>
+        <button class="nsf" type="button" data-ql="disenadora" tabindex="-1" aria-hidden="true" style="--i:1;--r:4deg"><span class="nsf-doc"><span class="nsf-pv"><img src="/assets/inicio/ficha-disenadora-min.webp?v=2" alt="" width="360" height="203" loading="lazy"></span><span class="nsf-ext">PNG</span></span><b>Diseño.png</b><small>Marca y diseño</small></button>
       </div>
       <div class="hero-copy">
         <button class="pill ptog" type="button" aria-pressed="false" aria-label="Cambiar entre Quiénes somos y Kaiva Studio"><i class="pill-thumb" aria-hidden="true"></i><span class="seg on">Quiénes somos</span><span class="seg">Kaiva Studio</span></button>
         <h1><span class="dim">Diseño y tecnología,</span> en un mismo equipo</h1>
-        <p class="lede">Kaiva Studio es un estudio digital de Colombia. Diseñamos y construimos marcas, páginas web y software a medida para empresas.</p>
+        <p class="lede">Kaiva Studio es un estudio digital en Colombia. Diseñamos y construimos marcas, páginas web y software a medida para empresas de Colombia y Latinoamérica.</p>
         <div class="actions"><a class="btn btn-white" href="/agendar/">Agendar llamada</a><a class="btn btn-ghost" href="/portfolio/">Ver portfolio <svg><use href="#i-arrow"/></svg></a></div>
       </div>
     </header>
@@ -1164,6 +1189,36 @@ input,textarea{cursor:text}
         <li data-from="0" data-to="1"><b><span class="val">1</span><small>equipo</small></b><span>Diseño y desarrollo juntos desde el primer día: lo que apruebas es lo que se publica.</span></li>
         <li data-from="0" data-to="100" data-suffix="&nbsp;%"><b><span class="val">100&nbsp;%</span><small>remoto</small></b><span>Por videollamada, correo y WhatsApp, con empresas de cualquier parte del mundo.</span></li>
       </ul>
+    </section>
+
+    <section class="ns-sec" aria-labelledby="ns-team-t">
+      <div class="ns-row">
+        <h2 id="ns-team-t"><span class="dim">Quiénes hacen</span> tu proyecto</h2>
+        <p>Somos un estudio dirigido por sus dos fundadores. Diseño e ingeniería trabajan juntos desde el primer día, para que lo que apruebas sea exactamente lo que sale en línea.</p>
+      </div>
+      <div class="ns-founders">
+        <article class="ns-fcard">
+          <div class="ns-fhead">
+            <span class="ns-init" aria-hidden="true">MC</span>
+            <div>
+              <h3>Mateo Castro</h3>
+              <span class="ns-role">Co-fundador · Ingeniería y software a medida</span>
+            </div>
+          </div>
+          <p>Arquitectura web, portales privados, pasarelas de pago e integraciones con los sistemas de tu empresa.</p>
+        </article>
+        <article class="ns-fcard v">
+          <div class="ns-fhead">
+            <span class="ns-init" aria-hidden="true">SV</span>
+            <div>
+              <h3>Sarah Vargas Romero</h3>
+              <span class="ns-role">Co-fundadora · Dirección de diseño y marca</span>
+            </div>
+          </div>
+          <p>Estrategia de marca, identidad visual y experiencia web diseñada desde cero, sin plantillas.</p>
+        </article>
+      </div>
+      <p class="ns-direct">Hablas directo con quienes diseñan y programan tu proyecto, sin intermediarios.</p>
     </section>
 
     <div class="ns-board" id="nsBoard">
