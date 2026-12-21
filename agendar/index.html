@@ -698,7 +698,7 @@ h1 .dim .w:hover,h2 .dim .w:hover{color:var(--violet-text);transition:color .08s
 .note-wrap{position:relative;width:180px;height:180px;margin-bottom:-2px;transform:rotate(-4deg)}
 .note-shadow{position:absolute;left:0;top:0;width:330px;height:430px;filter:blur(7px);opacity:.95;pointer-events:none}
 .note-shadow i{position:absolute;inset:0;background:linear-gradient(165deg,rgba(20,2,40,.55) 0%,rgba(20,2,40,.25) 40%,rgba(20,2,40,0) 80%);clip-path:polygon(180px 2px,300px 240px,300px 420px,128px 420px,2px 180px,180px 180px)}
-.sticky{position:absolute;inset:0;padding:22px 20px;background:var(--paper);color:var(--ink);display:grid;align-content:center;justify-items:start;gap:10px;text-align:left;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.sticky{position:absolute;inset:0;padding:22px 20px;background:var(--paper);color:var(--ink);display:grid;align-content:center;justify-items:center;gap:10px;text-align:center;box-shadow:0 1px 1px rgba(0,0,0,.06)}
 .sticky::before{content:"";position:absolute;top:-12px;left:50%;width:74px;height:24px;margin-left:-37px;background:rgba(255,255,255,.5);transform:rotate(3deg)}
 .sticky b{font-size:23px;font-weight:600;letter-spacing:-.045em;line-height:1}
 .sticky span{font-size:12.5px;color:var(--ink-2);line-height:1.35}
@@ -989,6 +989,8 @@ input,textarea{cursor:text}
 .final::after{opacity:.55}
 .final .ag-h{font-size:clamp(2.1rem,min(5.2vw,7.2vh),4.2rem);letter-spacing:-.05em;max-width:15ch;line-height:1}
 .final .ag-h .dim{color:rgba(255,255,255,.55)}
+.ag-sub{margin:-6px 0 4px;font-size:clamp(15px,1.25vw,18px);line-height:1.4;color:rgba(255,255,255,.82);text-align:center}
+
 </style>
 </head>
 <body>
@@ -1032,28 +1034,19 @@ input,textarea{cursor:text}
     <div class="final-core">
       <div class="note-wrap" id="note" aria-hidden="true">
         <div class="note-shadow"><i></i></div>
-        <div class="sticky"><b>¿Tienes un proyecto?</b><span>Cuéntanos qué necesitas.<br><i>— Kaiva Studio</i></span></div>
+        <div class="sticky"><b>¿Tienes un proyecto?</b></div>
       </div>
-      <h1 class="ag-h" id="ag-t"><span class="dim">Hablemos de</span> tu empresa</h1>
+      <h1 class="ag-h" id="ag-t"><span class="dim">Cuéntanos</span> de tu marca</h1>
+      <p class="ag-sub">Escribe tu correo y completa un brief.</p>
       <form class="mail-form" id="mailForm" novalidate>
         <label class="sr-only" for="email">Tu correo electrónico</label>
         <input id="email" name="email" type="email" placeholder="Tu correo electrónico" autocomplete="email" required>
         <input class="hp" type="text" id="cWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit">Pedir llamada</button>
+        <button type="submit">Enviar</button>
       </form>
-      <label class="consent" for="cPrivacy"><input type="checkbox" id="cPrivacy" required> <span>Autorizo a Kaiva Studio a tratar mis datos para responder mi solicitud, según la <a href="/privacidad/">política de privacidad</a>.</span></label>
-      <p class="form-note" id="formNote" aria-live="polite">Te contestamos el mismo día o el siguiente, de lunes a viernes, de 8:00 a. m. a 6:00 p. m.</p>
-      <a class="wa-cta" href="https://wa.me/573010119465?text=Hola%20Kaiva%2C%20quiero%20hablar%20sobre%20un%20proyecto%20para%20mi%20empresa." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>¿Prefieres escribirnos ya? Hablar por WhatsApp</a>
-      <ul class="ag-trust" aria-label="Cómo trabajamos">
-        <li>Respuesta el mismo día hábil</li>
-        <li>Propuesta y fechas por escrito</li>
-        <li>Dominio, código y accesos a tu nombre</li>
-      </ul>
-      <div class="contacts">
-        <a href="mailto:info@kaivastudio.com">info@kaivastudio.com</a>
-        <a href="https://wa.me/573010119465" target="_blank" rel="noopener">WhatsApp +57 301 011 9465</a>
-      </div>
-      <a class="ns-link" href="/nosotros/">Conoce quiénes somos <svg><use href="#i-arrow"/></svg></a>
+      <label class="consent" for="cPrivacy"><input type="checkbox" id="cPrivacy" required> <span>Acepto la <a href="/privacidad/">política de privacidad</a>.</span></label>
+      <p class="form-note" id="formNote" aria-live="polite"></p>
+      <a class="wa-cta" href="https://wa.me/573010119465?text=Hola%20Kaiva%2C%20quiero%20hablar%20sobre%20un%20proyecto%20para%20mi%20empresa." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
     </div>
 
     <div class="foot">
