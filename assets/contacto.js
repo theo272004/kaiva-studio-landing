@@ -207,9 +207,9 @@
      ficha); si no llegó, van los generales, que piden el nombre al final. Se abre en otra pestaña para que
      esta página se quede donde estaba. */
   var BRIEFS = {
-    marca: 'https://diagnostico.kaivastudio.com/brief/marca/',
-    web: 'https://diagnostico.kaivastudio.com/brief/web/',
-    ambos: 'https://diagnostico.kaivastudio.com/brief/marca-y-web/'
+    marca: 'https://diagnostico.kaivastudio.com/brief/inicio/?para=marca',
+    web: 'https://diagnostico.kaivastudio.com/brief/inicio/?para=web',
+    ambos: 'https://diagnostico.kaivastudio.com/brief/inicio/?para=ambos'
   };
   var DIBUJOS = {
     /* una etiqueta de marca, una ventana de página, y las dos juntas */
