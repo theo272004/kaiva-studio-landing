@@ -151,6 +151,21 @@
     '.kv-sig a:hover,.kv-sig a:focus-visible{transform:translateY(-3px);outline-color:#fff}',
     '.kv-sig svg{width:44px;height:44px;fill:none;stroke:#4E1E86;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}',
     '.kv-sig small{display:block;margin-top:12px;font-size:12.5px;color:#fff;opacity:.85}',
+    '.kv-mas.kv-mas-fuera{display:none!important}',
+    /* /agendar/: tres cartas en abanico que salen al escribir el correo */
+    '.kv-sig.kv-sig-mano.abierto{animation:none;margin-top:26px}',
+    '.kv-sig-mano ul{display:flex;justify-content:center;gap:0}',
+    '.kv-sig-mano li{margin:0 -7px}',
+    '.kv-sig-mano li:nth-child(2){position:relative;z-index:2}',
+    '.kv-sig-mano a{width:128px;height:150px;justify-content:center;gap:12px;padding:12px;border-radius:22px;font-size:15px;box-shadow:0 18px 40px rgba(8,8,8,.3);transform:translateY(var(--y,0)) rotate(var(--g,0deg));animation:kvMano .6s cubic-bezier(.16,1,.3,1) both}',
+    '.kv-sig-mano li:nth-child(1) a{--g:-8deg;--y:6px;animation-delay:.04s}',
+    '.kv-sig-mano li:nth-child(2) a{--y:-10px;animation-delay:.12s}',
+    '.kv-sig-mano li:nth-child(3) a{--g:8deg;--y:6px;animation-delay:.2s}',
+    '.kv-sig-mano a:hover,.kv-sig-mano a:focus-visible{transform:translateY(-18px) rotate(0deg) scale(1.05);outline-color:transparent;z-index:3;position:relative}',
+    '.kv-sig-mano svg{width:58px;height:58px}',
+    '@keyframes kvMano{from{opacity:0;transform:translateY(60px) rotate(0deg)}to{opacity:1;transform:translateY(var(--y,0)) rotate(var(--g,0deg))}}',
+    '@media (prefers-reduced-motion:reduce){.kv-sig-mano a{animation:none}}',
+    '@media (max-width:420px){.kv-sig-mano a{width:102px;height:128px;font-size:14px}.kv-sig-mano svg{width:48px;height:48px}}',
     '@media (prefers-reduced-motion:reduce){.kv-sig.abierto{animation:none}.kv-sig a{transition:none}}',
     '@media (prefers-reduced-motion:reduce){.kv-mas.abierto{animation:none}}',
     '@media (prefers-reduced-motion:reduce){.mail-form .kv-ok,.mail-form .kv-ok path,.mail-form .kv-ok svg,.mail-form.kv-enviado input,.mail-form.kv-enviado button{transition:none}.mail-form .kv-ok svg{transform:none}.kv-sello{animation:none;opacity:1;transform:rotate(-12deg)}.mail-form.kv-error{animation:none}}'
@@ -213,16 +228,31 @@
     '</ul>' +
     '<small>Lo que respondas se guarda solo. Puedes seguir después.</small>';
   mas.parentNode.insertBefore(sig, mas.nextSibling);
+  /* En /agendar/ («Cuéntanos de tu marca», pedido de Cami el 21 dic): las tres opciones se ven de una,
+     arriba del correo, y cada una abre su brief. El correo queda debajo con «Enviar». */
+  var enAgendar = location.pathname.replace(/index\.html$/, '') === '/agendar/';
   function ofrecerBrief(enlaces) {
     [].forEach.call(sig.querySelectorAll('a[data-brief]'), function (a) {
       var cual = a.getAttribute('data-brief');
       var u = enlaces && typeof enlaces[cual] === 'string' && enlaces[cual].indexOf('https://diagnostico.kaivastudio.com/brief/') === 0 ? enlaces[cual] : BRIEFS[cual];
       a.href = u;
+      if (a.getAttribute('data-escucha')) return;
+      a.setAttribute('data-escucha', '1');
       a.addEventListener('click', function () {
         if (typeof window.gtag === 'function') window.gtag('event', 'brief_abrir', { cual: cual, pagina: location.pathname });
       });
     });
     sig.classList.add('abierto');
+  }
+  if (enAgendar) {
+    /* Aquí no van los campos de la marca: lo pregunta el brief. Al empezar a escribir el correo salen
+       las tres cartas (marca, web o las dos), casi sin texto; cada una abre su brief. */
+    mas.classList.add('kv-mas-fuera');
+    sig.classList.add('kv-sig-mano');
+    [].forEach.call(sig.querySelectorAll('b, p, small'), function (n) { n.remove(); });
+    sig.querySelector('[data-brief="marca"] span').textContent = 'Marca';
+    sig.querySelector('[data-brief="web"] span').textContent = 'Web';
+    email.addEventListener('input', function () { if (email.value.trim() && !sig.classList.contains('abierto')) ofrecerBrief(null); });
   }
 
   function despegar() {
