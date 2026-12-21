@@ -228,9 +228,9 @@
     '</ul>' +
     '<small>Lo que respondas se guarda solo. Puedes seguir después.</small>';
   mas.parentNode.insertBefore(sig, mas.nextSibling);
-  /* En /agendar/ («Cuéntanos de tu marca», pedido de Cami el 21 dic): las tres opciones se ven de una,
-     arriba del correo, y cada una abre su brief. El correo queda debajo con «Enviar». */
-  var enAgendar = location.pathname.replace(/index\.html$/, '') === '/agendar/';
+  /* Desde el 21 dic, en todas las páginas con el formulario (antes solo /agendar/): al escribir el correo
+     salen las tres opciones, y cada una abre su brief. El correo queda debajo con «Enviar». */
+  var enAgendar = true;
   function ofrecerBrief(enlaces) {
     [].forEach.call(sig.querySelectorAll('a[data-brief]'), function (a) {
       var cual = a.getAttribute('data-brief');
