@@ -876,5 +876,7 @@ window.KV_EN = {
 "Estamos en Barranquilla: mismo horario, mismo país y propuesta en pesos colombianos. Respondemos de lunes a viernes, de 8:00 a. m. a 6:00 p. m., el mismo día hábil.":"We're in Barranquilla: same hours, same country, and a proposal in Colombian pesos. We reply Monday to Friday, 8:00 a.m. to 6:00 p.m., the same business day.",
 "<span>Un estudio</span> en Barranquilla":"<span>A studio</span> in Barranquilla",
 "Tienda virtual":"Online store",
-"Tu catálogo para vender en línea desde Barranquilla a todo el país: con tu marca, conectado a la pasarela de pagos que elijas y con el inventario y los pedidos en orden.":"Your catalog to sell online from Barranquilla to the whole country: with your brand, connected to the payment gateway you choose, and with inventory and orders in order."
+"Tu catálogo para vender en línea desde Barranquilla a todo el país: con tu marca, conectado a la pasarela de pagos que elijas y con el inventario y los pedidos en orden.":"Your catalog to sell online from Barranquilla to the whole country: with your brand, connected to the payment gateway you choose, and with inventory and orders in order.",
+"Páginas web, marca y software en Barranquilla | Kaiva Studio":"Websites, Branding and Software in Barranquilla | Kaiva Studio",
+"Diseñamos la web, la marca y el software de tu empresa desde Barranquilla para todo el país, y seguimos contigo después del lanzamiento.":"We design your company's website, brand and software from Barranquilla for the whole country, and we stay with you after launch."
 };
