@@ -365,6 +365,8 @@ window.KV_EN = {
 "Diseño de marca<span></span>":"Brand design<span></span>",
 "Diseño de marca<svg></svg>":"Brand design<svg></svg>",
 "Diseño de páginas web en Barranquilla | Kaiva Studio":"Website Design in Barranquilla | Kaiva Studio",
+"Páginas web en Barranquilla a medida | Kaiva Studio":"Custom Websites in Barranquilla | Kaiva Studio",
+"Hacemos páginas web en Barranquilla para empresas que quieren verse tan bien como trabajan: diseñadas y programadas desde cero, sin plantillas, rápidas en el celular y pensadas para que quien entre termine escribiéndote. Somos un estudio de Barranquilla y trabajamos con empresas de todo el país.":"We build websites in Barranquilla for companies that want to look as good as they work: designed and coded from scratch, no templates, fast on phones, and made so visitors end up reaching out. We're a Barranquilla studio working with companies across the country.",
 "Diseño de páginas web para toda Colombia: sitios rápidos, pensados para que un cliente nuevo entienda en segundos qué haces y te escriba.":"Web design across Colombia: fast websites, built so a new customer understands what you do in seconds and reaches out.",
 "Diseño de páginas web en Barranquilla, a medida y sin plantillas: rápidas en el celular, con SEO técnico y a tu nombre. Listas desde 2 a 3 semanas.":"Custom website design in Barranquilla, no templates: fast on mobile, SEO-ready and in your name. Ready in as little as 2 to 3 weeks.",
 "Diseño de páginas web en Colombia y Latinoamérica | Kaiva Studio":"Website Design in Colombia and Latin America | Kaiva Studio",
